@@ -10,6 +10,7 @@ import UserDetails from "./pages/UserDetails";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import FloatingQR from "./components/FloatingQR";
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
         <Route path="*" element={<NotFound />} />
       </Routes>
 
+      <FloatingQR />
       <Footer />
     </>
   );

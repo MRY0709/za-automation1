@@ -15,6 +15,7 @@ function Home() {
   return (
     <>
       <Hero />
+      <section className="home-page page-bg"></section>
 
       <section className="features">
         <h2 className="section-title">Industrial Services</h2>
@@ -101,39 +102,39 @@ function Home() {
 
         <div className="machinery-grid">
           <div className="machinery-card">
-            <img src={abiMachine} alt="ABI Sheet Pile Machines" />
+            <img src={abiMachine} alt="Abi Sheet Pile Machine" />
 
-            <h3>ABI Sheet Pile Machines</h3>
+            <h3>Abi Sheet Pile Machine</h3>
           </div>
 
           <div className="machinery-card">
             <img src={drillingRig} alt="Rotary Drilling Rigs" />
 
-            <h3>Rotary Drilling Rigs</h3>
+            <h3>Bauer RTG Vibro</h3>
           </div>
 
           <div className="machinery-card">
             <img src={vibroHammer} alt="Vibro Hammers" />
 
-            <h3>Free Hanging Vibro Hammers</h3>
+            <h3>Diaphragm Wall Construction</h3>
           </div>
 
           <div className="machinery-card">
             <img src={hydraulicUnit} alt="Hydraulic Systems" />
 
-            <h3>Hydraulic Power Units</h3>
+            <h3>Hydraulic Rotary Drilling Rig</h3>
           </div>
 
           <div className="machinery-card">
             <img src={foundationEquipment} alt="Foundation Equipment" />
 
-            <h3>Foundation Drilling Equipment</h3>
+            <h3>Liebherr Drilling Rig</h3>
           </div>
 
           <div className="machinery-card">
             <img src={crane} alt="Crane Machinery" />
 
-            <h3>Crane & Lifting Machinery</h3>
+            <h3>Rotary Drilling Rig</h3>
           </div>
         </div>
       </section>
